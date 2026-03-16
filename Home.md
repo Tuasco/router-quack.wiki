@@ -1,0 +1,32 @@
+# 🦆 Welcome to the router-quack wiki!
+
+## Why does router-quack exist?
+
+After starting as a networking class project, router quack aims to evolve to become a seasoned general purpose network configuration tool, supporting as many RFCs and vendors as possible while having reasonable defaults and an intuitive interface/syntax.
+
+## What is next?
+
+Currently and for the foreseeable future, we will stick to a couple of rules and goals. Naturally, once the goals have been achieved, new ones are to come, and rules and restrictions are to be lifted.
+
+### 🛑 Restrictions
+
+- Configuration generation and deployment only
+- Native CLI commands only
+- Strong focus on Cisco's IOS
+- Unsupported legacy protocols
+
+> [!NOTE]  
+> I won't hear it, RSVP is legacy 😤.
+
+### 🎯 Goals
+
+- Support basic AS and inter AS setups
+- Support L2VPN
+- Simple configuration
+- If your config isn't too exotic, the defaults will suit you
+
+## How can I use it?
+
+For basic installation and CLI usage, please refer to the [README](https://github.com/Tuasco/router-quack/blob/main/README.md).
+
+To start writing configuration intents, you must write them in [YAML](https://yaml.org/). You can find the documentation [here](https://example.org).
