@@ -1,0 +1,1 @@
+[Home](https://github.com/Tuasco/router-quack/wiki)
