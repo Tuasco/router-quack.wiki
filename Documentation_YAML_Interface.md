@@ -54,3 +54,9 @@ addresses:
 
 > [!WARNING]
 > Interfaces can only have one IPv4 address. If you set `networks` to `ipv4` or `both` (see the AS documentation on [IP versions](Documentation_YAML_AS#ip-versions-networks)) and provide a manual IPv4 address, it must match the neighbour's interface to form a link address.
+
+---
+
+<p align="center">
+  <a href="Documentation_YAML_TOC">🏠 Back to Summary</a>
+</p>
