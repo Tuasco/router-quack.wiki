@@ -61,7 +61,7 @@ info2:
   key2: value4
 ```
 
-# Go wild!
+### Go wild!
 
 Using these simple concepts, you can serialise virtually anything you can think of.
 
