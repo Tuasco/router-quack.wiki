@@ -64,3 +64,11 @@ Some settings are no intrinsic to AS, rather to routers, yet they are defined at
 These settings are:
 * [Vendor (`brand`)](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Router#vendor-brand)
 * [Ownership (`external`)](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Router#ownership-external)
+
+---
+
+<p align="center">
+  <a href="Documentation_YAML_TOC">🏠 Back to Summary</a>
+  &nbsp; 🦆  &nbsp;
+  <a href="Documentation_YAML_Router">Next: Router configuration ▶️</a>
+</p>
