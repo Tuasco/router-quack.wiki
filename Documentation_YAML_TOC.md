@@ -7,14 +7,13 @@ This aims to be a comprehensive user documentation of router-quack for the **YAM
 * [Introduction](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Intro)
   * [Why YAML?](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Intro#why-yaml)
   * [How to write YAML?](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Intro#how-to-write-yaml)
-* AS configuration
-  * Internal Gateway Protocols (`igp`)
-  * IP versions (`networks`)
-  * Loopback spaces (`loopback_space_v4` and `loopback_space_v6`)
-  * Defining routers (`routers`)
-  * Other default settings
-    * Default vendor (`brand`)
-    * Default ownership (`external`)
+* [AS configuration](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_AS)
+  * [Internal Gateway Protocols (`igp`)](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_AS#internal-gateway-protocol-igp)
+  * [IP versions (`networks`)](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_AS#ip-versions-networks)
+  * [Loopback spaces (`loopback_space_v4` and `loopback_space_v6`)](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_AS#loopback-spaces-loopback_space_v4-and-loopback_space_v6)
+  * [Networks spaces (`networks_space_v4` and `networks_space_v6`)](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_AS#networks-spaces-networks_space_v4-and-networks_space_v6)
+  * [Defining routers (`routers`)](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_AS#defining-routers-routers)
+  * [Other default settings](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_AS#global-settings)
 * Router configuration
   * Router ID (`id`)
   * Vendor (`brand`)
