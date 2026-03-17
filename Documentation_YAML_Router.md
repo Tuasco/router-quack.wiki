@@ -68,3 +68,11 @@ To see how to define interfaces, check out the documentation of [interface confi
 
 > [!IMPORTANT]
 > Interfaces' names must be unique. router-quack doesn't check their validity with the router.
+
+---
+
+<p align="center">
+  <a href="Documentation_YAML_TOC">🏠 Back to Summary</a>
+  &nbsp; 🦆  &nbsp;
+  <a href="Documentation_YAML_Interface">Next: Interface configuration ▶️</a>
+</p>
