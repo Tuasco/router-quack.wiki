@@ -6,7 +6,7 @@ After starting as a networking class project, router-quack aims to evolve to bec
 
 For basic installation and CLI usage, please refer to the [README](https://github.com/Tuasco/router-quack/blob/main/README.md).
 
-To start writing configuration intents, you must write them in [YAML](https://yaml.org/). You can find the documentation [here](https://github.com/Tuasco/router-quack/wiki/Documentation).
+To start writing configuration intents in [YAML](https://yaml.org/), refer to the [documentation](https://github.com/Tuasco/router-quack/wiki/Documentation).
 
 ## Architecture
 
@@ -35,4 +35,4 @@ Currently and for the foreseeable future, we will stick to a couple of **rules**
 - Support basic AS and inter AS setups
 - Support L2VPN
 - Simple configuration
-- If your config isn't too exotic, the defaults will suit you
+- Good defaults
