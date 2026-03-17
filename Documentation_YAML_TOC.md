@@ -4,7 +4,9 @@ This aims to be a comprehensive user documentation of router-quack for the **YAM
 
 ## Summary
 
-* Introduction
+* [Introduction](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Intro)
+  * [Why YAML?](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Intro#why-yaml)
+  * [How to write YAML?](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Intro#how-to-write-yaml)
 * AS configuration
   * Internal Gateway Protocols (`igp`)
   * IP versions (`networks`)
