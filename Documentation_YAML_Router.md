@@ -10,7 +10,7 @@ Example:
 id: "123.145.167.189"
 ```
 
-> [!IMPORTANT]
+> [!NOTE]
 > This field isn't required, but a router must have an ID, which is why if you don't set one, it will be generated for you. If no `id` is specified, it falls back to the IPv4 loopback. If none was specified, a unique ID is generated based on the router's name.
 
 ## Vendor (`brand`)
@@ -44,7 +44,7 @@ Example:
 external: true
 ```
 
-> [!CAUTION]
+> [!WARNING]
 > The interfaces of external routers must have manually defined valid link addresses for all of their interfaces. See the interface documentation on [IP and link addresses](https://example.org).
 
 > [!TIP]
@@ -67,4 +67,4 @@ interfaces:
 To see how to define interfaces, check out the documentation of [interface configuration](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Interface) in YAML.
 
 > [!IMPORTANT]
-> Interface names must be unique. router-quack doesn't check their validity with the router.
+> Interfaces' names must be unique. router-quack doesn't check their validity with the router.
