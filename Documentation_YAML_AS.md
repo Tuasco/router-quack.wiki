@@ -54,6 +54,9 @@ routers:
 
 To see how to define routers, check out the documentation of [router configuration](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Router) in YAML.
 
+> [!WARNING]
+> Currently, router names must be unique, even across ASs. For more information, see [#15](https://github.com/Tuasco/router-quack/issues/15)
+
 ## Global settings
 
 Some settings are no intrinsic to AS, rather to routers, yet they are defined at the AS level to be applied to **all routers by default** (hence the 'global'). Naturally, they can be overridden in each router.
