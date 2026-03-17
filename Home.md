@@ -6,7 +6,7 @@ After starting as a networking class project, router-quack aims to evolve to bec
 
 For basic installation and CLI usage, please refer to the [README](https://github.com/Tuasco/router-quack/blob/main/README.md).
 
-To start writing configuration intents in [YAML](https://yaml.org/), refer to the [documentation](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML).
+To start writing configuration intents in [YAML](https://yaml.org/), refer to the [documentation](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_TOC).
 
 ## Architecture
 
