@@ -20,7 +20,13 @@ This aims to be a comprehensive user documentation of router-quack for the **YAM
   * [Loopback addresses (`loopback_v4` and `loopback_v6`)](Documentation_YAML_Router#loopback-addresses-loopback_v4-and-loopback_v6)
   * [Ownership (`external`)](Documentation_YAML_Router#ownership-external)
   * [Defining interfaces (`interfaces`)](Documentation_YAML_Router#defining-interfaces-interfaces)
-* Interface configuration
-  * Neighbour router (`neighbour`)
-  * BGP relationship (`bgp`)
-  * IP addresses and link addresses (`addresses`)
+* [Interface configuration](Documentation_YAML_Interface)
+  * [Neighbour router (`neighbour`)](Documentation_YAML_Interface#neighbour-router-neighbour)
+  * [BGP relationship (`bgp`)](Documentation_YAML_Interface#bgp-relationship-bgp)
+  * [IP addresses and link addresses (`addresses`)](Documentation_YAML_Interface#ip-addresses-and-link-addresses-addresses)
+
+---
+
+<p align="center">
+  <a href="Documentation_YAML_AS">Next: Introduction ▶️</a>
+</p>
