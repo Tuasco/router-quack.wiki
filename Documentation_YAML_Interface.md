@@ -58,5 +58,5 @@ addresses:
 ---
 
 <p align="center">
-  <a href="Documentation_YAML_TOC">🏠 Back to Summary</a>
+  <a href="Documentation_YAML_TOC">📖 Back to Summary</a>
 </p>
