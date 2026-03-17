@@ -68,7 +68,7 @@ These settings are:
 ---
 
 <p align="center">
-  <a href="Documentation_YAML_TOC">🏠 Back to Summary</a>
+  <a href="Documentation_YAML_TOC">📖 Back to Summary</a>
   &nbsp; 🦆  &nbsp;
   <a href="Documentation_YAML_Router">Next: Router configuration ▶️</a>
 </p>
