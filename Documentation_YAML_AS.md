@@ -54,7 +54,7 @@ routers:
 
 To see how to define routers, check out the documentation of [router configuration](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Router) in YAML.
 
-> [!WARNING]
+> [!CAUTION]
 > Currently, router names must be unique, even across ASs. For more information, see [#15](https://github.com/Tuasco/router-quack/issues/15)
 
 ## Global settings
