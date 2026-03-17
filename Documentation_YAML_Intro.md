@@ -79,6 +79,10 @@ client:
       received_at: "2035/08/21"
 ```
 
+---
+
 <p align="center">
-  <a href="https://example.org"><b>Next: Writing YAML intent files (defining an AS) ➔</b></a>
+  <a href="Documentation_YAML_TOC">🏠 Back to Summary</a>
+  &nbsp; 🦆  &nbsp;
+  <a href="Documentation_YAML_AS">Next: AS configuration ▶️</a>
 </p>
