@@ -5,14 +5,14 @@
 `igp` refers to the set of protocols used **intra-AS**.
 
 Valid options are:
-* `ibgp` for iBGP with OSPF (*default*)
+* `iBGP` for iBGP with OSPF (*default*)
 
 ## IP versions (`networks`)
 
 `networks` refers to the IP versions used by the routers of the AS. This impacts **loopback**, as well as **link** addresses. In turn, it impacts **address-families** used by BGP.
 
 Valid options are:
-* `both`, `dual-stack` for both IPv4 and IPv6 (*default*)
+* `both, ipv6` for both IPv4 and IPv6 (*default*)
 * `ipv4` for IPv4 only
 * `ipv6` for IPv6 only
 
