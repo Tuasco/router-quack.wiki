@@ -12,9 +12,9 @@ Valid options are:
 `networks` refers to the IP versions used by the routers of the AS. This impacts **loopback**, as well as **link** addresses. In turn, it impacts **address-families** used by BGP.
 
 Valid options are:
-* `both, ipv6` for both IPv4 and IPv6 (*default*)
-* `ipv4` for IPv4 only
-* `ipv6` for IPv6 only
+* `IPv4, IPv6` for both IPv4 and IPv6 (*default*)
+* `IPv4` for IPv4 only
+* `IPv6` for IPv6 only
 
 > [!WARNING]
 > Once an address family is opted into, it becomes mandatory for all routers in the AS to have both a loopback and a link address of said family. This is achieved either by setting them [manually](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Router), or by setting the corresponding [loopback](#loopback-spaces-loopback_space_v4-and-loopback_space_v6) and [networks](#networks-spaces-networks_space_v4-and-networks_space_v6) spaces.
