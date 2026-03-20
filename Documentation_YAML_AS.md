@@ -6,6 +6,7 @@
 
 Valid options are:
 * `iBGP` for iBGP with OSPF (*default*)
+* `OSPF` for OSPF only core
 
 ## IP versions (`networks`)
 
