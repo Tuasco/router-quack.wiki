@@ -14,6 +14,41 @@ Example:
 neighbour: "R2"
 ```
 
+Parallel links are also supported. However, when many interfaces reference the same router, it is unclear to each interface which one exactly from the referenced router is its neighbour. In this case, you must explicitly specify the neighbour interface:
+
+```yaml
+R1:
+  interfaces:
+    GigabitEthernet1/0:
+      neighbour: "R2:GigabitEthernet1/0"
+    GigabitEthernet2/0:
+      neighbour: "R2:GigabitEthernet2/0"
+R2:
+  interfaces:
+    GigabitEthernet1/0:
+      neighbour: "R1:GigabitEthernet1/0"
+    GigabitEthernet2/0:
+      neighbour: "R1:GigabitEthernet2/0"
+```
+
+> [!TIP]
+> The same configuration can be minimally expressed:
+> ```yaml
+> R1:
+>   interfaces:
+>     GigabitEthernet1/0:
+>       neighbour: "R2:GigabitEthernet1/0" # Only specify this neighbour explicitly
+>     GigabitEthernet2/0:
+>       neighbour: "R2"
+> R2:
+>   interfaces:
+>     GigabitEthernet1/0:
+>       neighbour: "R1" # This doesn't need to be explicit because its neighbour is
+>     GigabitEthernet2/0:
+>       neighbour: "R1"
+> ```
+> The other two interfaces - `GigabitEthernet2/0` of both routers - are the only implicit interfaces left: they can safely be implicit.
+
 > [!CAUTION]
 > Currently, router-quack doesn't support parallel links (connecting two routers with more than one link) when the router's name is an `integer`, though we're working on it. See [#27](https://github.com/Tuasco/router-quack/issues/27).
 
@@ -27,15 +62,15 @@ Valid options are:
 * `peer` for setting a router as a peer
 * `provider` for setting a router as a provider
 
+> [!TIP]
+> When defining an inter-AS link, you almost always want to define a BGP relationship (other than `none`). When defining and intra-AS link, you almost always want no eBGP session
+
 > [!IMPORTANT]
 > BGP relationships must match. For instance, when set to `none`, it must also be set to `none` on the neighbour's interface.
 >
 > Other matching pairs include:
 > * `client` and `provider`
 > * `peer` and `peer`
-
-> [!TIP]
-> When defining an inter-AS link, you almost always want to define a BGP relationship (other than `none`). When defining and intra-AS link, you almost always want no eBGP session
 
 > [!CAUTION]
 > Currently, router-quack doesn't support actual BGP strategies, meaning free meals will be distributed 🍔. For more information, see [#18](https://github.com/Tuasco/router-quack/issues/18).
