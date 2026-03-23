@@ -49,6 +49,9 @@ R2:
 > ```
 > The other two interfaces - `GigabitEthernet2/0` of both routers - are the only implicit interfaces left: they can safely be implicit.
 
+> [!IMPORTANT]
+> When connecting to an **external router**, [IP link addresses](#ip-and-link-addresses-addresses) are expected. If the router is **in a different AS**, a warning will be thrown if no IP link addresses are found.
+
 > [!CAUTION]
 > Currently, router-quack doesn't support parallel links (connecting two routers with more than one link) when the router's name is an `integer`, though we're working on it. See [#27](https://github.com/Tuasco/router-quack/issues/27).
 
@@ -87,7 +90,7 @@ addresses:
   - "2001:1:1:1::12/128"
 ```
 
-> [!WARNING]
+> [!IMPORTANT]
 > Interfaces can only have one IPv4 address. If you set `networks` to `ipv4` or `both` (see the AS documentation on [IP versions](Documentation_YAML_AS#ip-versions-networks)) and provide a manual IPv4 address, it must match the neighbour's interface to form a link address.
 
 ---
