@@ -15,7 +15,7 @@ neighbour: "R2"
 ```
 
 > [!CAUTION]
-> Currently, router-quack doesn't support connecting two routers with more than one link, though we're working on it. See [#14](https://github.com/Tuasco/router-quack/issues/14).
+> Currently, router-quack doesn't support parallel links (connecting two routers with more than one link) when the router's name is an `integer`, though we're working on it. See [#27](https://github.com/Tuasco/router-quack/issues/27).
 
 ## BGP relationship (`bgp`)
 
