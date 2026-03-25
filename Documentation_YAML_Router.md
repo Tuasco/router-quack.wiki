@@ -27,7 +27,7 @@ Valid options are:
 Example:
 
 ```yaml
-loopback_space_v4: "10.1.1.1"
+loopback_v4: "10.1.1.1"
 loopback_v6: "2001:1:1:1::1"
 ```
 
