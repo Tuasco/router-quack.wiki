@@ -50,6 +50,23 @@ external: true
 > [!TIP]
 > `Processor`s are skipped on external routers.
 
+## Configuring BGP (`bgp`)
+
+`bgp` is an optional field that allows you to define both `ibgp` (a boolean) and `networks` (a list).
+
+`ibgp` sets whether the router should set an **iBGP sessions** with other routers in the same AS, that have this set to `true`. By default, true if the [IGP](Documentation_YAML_AS#internal-gateway-protocol-igp) is *iBGP*, else false.
+
+`networks` sets a list of **advertised networks**. IPv4 and IPv6 networks go into their respective address family configuration. By default, this list is empty.
+
+Example:
+
+```yaml
+bgp:
+  ibgp: true
+  networks:
+    - "8.8.8.8/32"
+```
+
 ## Defining interfaces (`interfaces`)
 
 `interfaces` take a dictionary of the interfaces of the router.
