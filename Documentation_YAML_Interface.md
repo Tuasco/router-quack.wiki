@@ -14,6 +14,18 @@ Example:
 neighbour: "R2"
 ```
 
+`neighbour` also accepts more explicit values. This is particularly useful (and really, the only valid form) when the **routers' names are integers**:
+```yaml
+# Long form
+neighbour:
+  as: 111
+  router: "R1"
+  interface: "GigabitEthernet1/0"
+
+# Short form
+neighbour: { as: 111, router: "R1", interface: "GigabitEthernet1/0" }
+```
+
 Parallel links are also supported. However, when many interfaces reference the same router, it is unclear to each interface which one exactly from the referenced router is its neighbour. In this case, you must explicitly specify the neighbour interface:
 
 ```yaml
@@ -51,9 +63,6 @@ R2:
 
 > [!IMPORTANT]
 > When connecting to an **external router**, [IP link addresses](#ip-and-link-addresses-addresses) are expected. If the router is **in a different AS**, a warning will be thrown if no IP link addresses are found.
-
-> [!CAUTION]
-> Currently, router-quack doesn't support parallel links (connecting two routers with more than one link) when the router's name is an `integer`, though we're working on it. See [#27](https://github.com/Tuasco/router-quack/issues/27).
 
 ## BGP relationship (`bgp`)
 
