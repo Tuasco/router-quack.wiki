@@ -67,6 +67,18 @@ bgp:
     - "8.8.8.8/32"
 ```
 
+## Additional custom configuration (`additional_config`)
+
+`additional_config` allows you to write your own **router configuration**, which will be simply appended to the generated router configuration files. The configuration written here isn't checked and might clash with the generated configuration. No syntax check is performed neither. A warning is thrown if this feature is used.
+
+Example:
+
+```yaml
+additional_config: |
+  ip http server
+  ip http secure-server
+```
+
 ## Defining interfaces (`interfaces`)
 
 `interfaces` take a dictionary of the interfaces of the router.
