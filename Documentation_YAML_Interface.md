@@ -102,6 +102,18 @@ addresses:
 > [!IMPORTANT]
 > Interfaces can only have one IPv4 address. If you set `networks` to `ipv4` or `both` (see the AS documentation on [IP versions](Documentation_YAML_AS#ip-versions-networks)) and provide a manual IPv4 address, it must match the neighbour's interface to form a link address.
 
+## Additional custom configuration (`additional_config`)
+
+`additional_config` allows you to write your own **interface configuration**, which will be simply appended to the generated interface configuration files. The configuration written here isn't checked and might clash with the generated configuration. No syntax check is performed neither. A warning is thrown if this feature is used.
+
+Example:
+
+```yaml
+additional_config: |
+  ip redirects
+  ipv6 redirects
+```
+
 ---
 
 <p align="center">
