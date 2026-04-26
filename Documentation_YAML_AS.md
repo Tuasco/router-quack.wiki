@@ -1,24 +1,31 @@
 # AS configuration
 
+## IP versions (`address_family`)
+
+`address_family` refers to the IP versions used by the routers of the AS. This impacts **loopback**, as well as **link** addresses. In turn, it impacts **address-families** used by BGP.
+
+Valid options are:
+* `Both`, `Dual` or `IPv4, IPv6` for both IPv4 and IPv6 (*default*)
+* `IPv4` for IPv4 only
+* `IPv6` for IPv6 only
+
+> [!TIP]
+> In the case of an MPLS core, setting IPv6 only enables 6PE.
+
 ## Internal Gateway Protocol (`igp`)
 
 `igp` refers to the set of protocols used **intra-AS**.
 
 Valid options are:
-* `iBGP` for iBGP with OSPF (*default*)
-* `OSPF` for OSPF only core
+* `OSPF` for OSPF only core (*default*)
 
-## IP versions (`networks`)
+## Internal Gateway Protocol (`core`)
 
-`networks` refers to the IP versions used by the routers of the AS. This impacts **loopback**, as well as **link** addresses. In turn, it impacts **address-families** used by BGP.
+`core` refers to the core's main **intra-AS** protocol.
 
 Valid options are:
-* `IPv4, IPv6` for both IPv4 and IPv6 (*default*)
-* `IPv4` for IPv4 only
-* `IPv6` for IPv6 only
-
-> [!WARNING]
-> Once an address family is opted into, it becomes mandatory for all routers in the AS to have both a loopback and a link address of said family. This is achieved either by setting them [manually](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Router), or by setting the corresponding [loopback](#loopback-spaces-loopback_space_v4-and-loopback_space_v6) and [networks](#networks-spaces-networks_space_v4-and-networks_space_v6) spaces.
+* `iBGP` for full-mesh iBGP (*default*)
+* `LDP` for an LDP core
 
 ## Loopback spaces (`loopback_space_v4` and `loopback_space_v6`)
 
@@ -55,8 +62,15 @@ routers:
 
 To see how to define routers, check out the documentation of [router configuration](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Router) in YAML.
 
-> [!CAUTION]
-> Currently, router names must be unique, even across ASs. For more information, see [#15](https://github.com/Tuasco/router-quack/issues/15)
+## Deploy (`deploy`)
+
+`deploy` sets one or multiple auto-deploy methods to run after the pipeline was successful and the configuration files have been successfully generated. Valid options are:
+
+- ```yaml
+  gns3: # For GNS3
+    server: "http://localhost:3080"
+    project: "Quack"
+  ```
 
 ## Global settings
 
