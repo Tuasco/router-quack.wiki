@@ -12,7 +12,7 @@ Valid options are:
 > [!TIP]
 > In the case of an MPLS core, setting IPv6 only enables 6PE.
 
-## Internal Gateway Protocol (`igp`)
+## Core Protocol (`igp`)
 
 `igp` refers to the set of protocols used **intra-AS**.
 
