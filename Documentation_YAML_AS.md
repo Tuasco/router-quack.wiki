@@ -12,14 +12,14 @@ Valid options are:
 > [!TIP]
 > In the case of an MPLS core, setting IPv6 only enables 6PE.
 
-## Core Protocol (`igp`)
+## Internal Gateway Protocol (`igp`)
 
 `igp` refers to the set of protocols used **intra-AS**.
 
 Valid options are:
 * `OSPF` for OSPF only core (*default*)
 
-## Internal Gateway Protocol (`core`)
+## Core Protocol (`core`)
 
 `core` refers to the core's main **intra-AS** protocol.
 
