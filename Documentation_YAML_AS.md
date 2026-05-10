@@ -77,8 +77,9 @@ To see how to define routers, check out the documentation of [router configurati
 Some settings are no intrinsic to AS, rather to routers, yet they are defined at the AS level to be applied to **all routers by default** (hence the 'global'). Naturally, they can be overridden in each router.
 
 These settings are:
-* [Vendor (`brand`)](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Router#vendor-brand)
-* [Ownership (`external`)](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Router#ownership-external)
+* [Vendor (`brand`)](Documentation_YAML_Router#vendor-brand)
+* [Ownership (`external`)](Documentation_YAML_Router#ownership-external)
+* [Configuring VRFs (`vrfs`)](Documentation_YAML_Router#configuring-vrfs-vrfs)
 
 ---
 
