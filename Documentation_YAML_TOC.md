@@ -28,6 +28,7 @@ This aims to be a comprehensive user documentation of router-quack for the **YAM
 * [Interface configuration](Documentation_YAML_Interface)
   * [Neighbour router (`neighbour`)](Documentation_YAML_Interface#neighbour-router-neighbour)
   * [BGP relationship (`bgp`)](Documentation_YAML_Interface#bgp-relationship-bgp)
+  * [VRF (`vrf`)](Documentation_YAML_Interface#vrf-vrf)
   * [IP and link addresses (`addresses`)](Documentation_YAML_Interface#ip-and-link-addresses-addresses)
 
 ---
