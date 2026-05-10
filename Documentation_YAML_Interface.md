@@ -84,8 +84,16 @@ Valid options are:
 > * `client` and `provider`
 > * `peer` and `peer`
 
-> [!CAUTION]
-> Currently, router-quack doesn't support actual BGP strategies, meaning free meals will be distributed 🍔. For more information, see [#18](https://github.com/Tuasco/router-quack/issues/18).
+## VRF (`vrf`)
+
+When assigning a VRF to an interface, you must make sure the VRF is declared [at the router's level](Documentation_YAML_Router#configuring-vrfs-vrfs) ([or the AS's](Documentation_YAML_AS#global-settings)). Then, you use the same name in the interface:
+
+```yaml
+vrf: "CUSTOMER_A"
+```
+
+> [!IMPORTANT]
+> Because of BGP route filtering, setting other bgp relationships than `provider` on the CE and `client` on the PE won't work.
 
 ## IP and link addresses (`addresses`)
 
