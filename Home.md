@@ -10,11 +10,12 @@ To start writing configuration intents in [YAML](https://yaml.org/), refer to th
 
 ## Architecture
 
-First, router-quack takes inputs. Those are mostly **intent files**, but also **flags** (i.e. to enable strict mode). Then, when you execute the program, the intent files go through a *pipeline* with multiple steps, namely:
+First, router-quack takes inputs. Those are mostly **intent files**, but also **flags** (i.e. to enable strict mode). Then the intent files go through a *pipeline* with multiple steps, namely:
 1. **Parsers**, to serialise the data into objects, easier to work with
 1. **Validators**, to make sure the intent files make sense
 1. **Processors**, to automatically generate and resolve missing pre-device configuration
 1. **Configuration file writers**, to generate the configuration files that go into individual device.
+1. **Deployers**, to deploy the generated configurations.
 
 ## What is next?
 
