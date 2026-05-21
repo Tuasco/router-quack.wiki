@@ -24,8 +24,9 @@ Valid options are:
 `core` refers to the core's main **intra-AS** protocol.
 
 Valid options are:
-* `iBGP` for full-mesh iBGP (*default*)
+* `iBGP` for full-mesh iBGP
 * `LDP` for an LDP core
+* `None` for nothing (*default*)
 
 ## Loopback spaces (`loopback_space_v4` and `loopback_space_v6`)
 
