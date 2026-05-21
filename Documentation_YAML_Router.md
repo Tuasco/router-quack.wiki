@@ -48,7 +48,9 @@ external: true
 
 `bgp` is an optional field that allows you to define both `ibgp` (a boolean) and `networks` (a list).
 
-`ibgp` sets whether the router should set an **iBGP sessions** with other routers in the same AS, that have this set to `true`. By default, true if the [IGP](Documentation_YAML_AS#internal-gateway-protocol-igp) is *iBGP*, else false.
+`ibgp` sets whether the router should set an **iBGP sessions** with other routers in the same AS. By default, true if the [IGP](Documentation_YAML_AS#internal-gateway-protocol-igp) is *iBGP* or if the router is on the edge without being VPN customer, else false.
+
+`policies` determines whether BGP policies should be applied. Enabled by default on Edge routers that aren't VPN customers.
 
 `networks` sets a list of **advertised networks**. IPv4 and IPv6 networks go into their respective address family configuration.
 
