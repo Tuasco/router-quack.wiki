@@ -2,7 +2,7 @@
 
 ## IP versions (`address_family`)
 
-`address_family` refers to the IP versions used by the routers of the AS. This impacts **loopback**, as well as **link** addresses. In turn, it impacts **address-families** used by BGP and whether 6PE and 6VPE are configured.
+`address_family` refers to the IP versions used by the routers of the AS. This impacts **loopback**, as well as **link** addresses. In turn, it impacts **address-families** used by BGP and whether **6PE** and **6VPE** are configured.
 
 Valid options are:
 * `Both`, `Dual` or `IPv4, IPv6` for both IPv4 and IPv6 (*default*)
