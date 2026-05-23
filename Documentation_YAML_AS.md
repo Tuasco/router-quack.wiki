@@ -18,7 +18,7 @@ Valid options are:
 
 Valid options are:
 * `OSPF` for OSPF only core
-* `None (*default*)
+* `None` (*default*)
 
 ## Core Protocol (`core`)
 
