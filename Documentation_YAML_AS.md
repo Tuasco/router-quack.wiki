@@ -17,7 +17,8 @@ Valid options are:
 `igp` refers to the set of protocols used **intra-AS**.
 
 Valid options are:
-* `OSPF` for OSPF only core (*default*)
+* `OSPF` for OSPF only core
+* `None (*default*)
 
 ## Core Protocol (`core`)
 
@@ -26,7 +27,7 @@ Valid options are:
 Valid options are:
 * `iBGP` for full-mesh iBGP
 * `LDP` for an LDP core
-* `None` for nothing (*default*)
+* `None` (*default*)
 
 ## Loopback spaces (`loopback_space_v4` and `loopback_space_v6`)
 
