@@ -82,6 +82,7 @@ These settings are:
 * [Vendor (`brand`)](Documentation_YAML_Router#vendor-brand)
 * [Ownership (`external`)](Documentation_YAML_Router#ownership-external)
 * [Configuring VRFs (`vrfs`)](Documentation_YAML_Router#configuring-vrfs-vrfs)
+* [MTU (`mtu`)](Documentation_YAML_Interface#mtu-mtu)
 
 ---
 
