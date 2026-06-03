@@ -49,6 +49,16 @@ networks_space_v4: "10.2.2.0/24"
 networks_space_v6: "2001:db8:1:1::/64"
 ```
 
+## Deploy (`deploy`)
+
+`deploy` sets one or multiple auto-deploy methods to run after the pipeline was successful and the configuration files have been successfully generated. Valid options are:
+
+- ```yaml
+  gns3: # For GNS3
+    server: "http://localhost:3080"
+    project: "Quack"
+  ```
+
 ## Defining routers (`routers`)
 
 `routers` take a dictionary of the routers of the AS.
@@ -63,16 +73,6 @@ routers:
 ```
 
 To see how to define routers, check out the documentation of [router configuration](https://github.com/Tuasco/router-quack/wiki/Documentation_YAML_Router) in YAML.
-
-## Deploy (`deploy`)
-
-`deploy` sets one or multiple auto-deploy methods to run after the pipeline was successful and the configuration files have been successfully generated. Valid options are:
-
-- ```yaml
-  gns3: # For GNS3
-    server: "http://localhost:3080"
-    project: "Quack"
-  ```
 
 ## Global settings
 
