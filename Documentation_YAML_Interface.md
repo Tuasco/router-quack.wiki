@@ -110,6 +110,16 @@ addresses:
 > [!IMPORTANT]
 > Interfaces can only have one IPv4 address. If you set `networks` to `ipv4` or `both` (see the AS documentation on [IP versions](Documentation_YAML_AS#ip-versions-networks)) and provide a manual IPv4 address, it must match the neighbour's interface to form a link address.
 
+## MTU (`mtu`)
+
+You can specify a custom MTU on any interface. If you change the MTU on two linked interfaces, they must match values. By default, this value is set to the neighbour's MTU, or 1524 in case of MPLS with `LDP`, or 1500.
+
+Example:
+
+```yaml
+mtu: 9000
+```
+
 ## Additional custom configuration (`additional_config`)
 
 `additional_config` allows you to write your own **interface configuration**, which will be simply appended to the generated interface configuration files. The configuration written here isn't checked and might clash with the generated configuration. No syntax check is performed neither. A warning is thrown if this feature is used.
