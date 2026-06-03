@@ -119,7 +119,7 @@ To see how to define interfaces, check out the documentation of [interface confi
 Some settings are no intrinsic to AS, rather to routers, yet they are defined at the AS level to be applied to all routers by default (hence the 'global'). Naturally, they can be overridden in each router.
 
 These settings are:
-- [MTU](Documentation_YAML_Interface#mtu-mtu)
+* [MTU (`mtu`)](Documentation_YAML_Interface#mtu-mtu)
 
 ---
 
