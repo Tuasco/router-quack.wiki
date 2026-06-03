@@ -31,6 +31,8 @@ This aims to be a comprehensive user documentation of router-quack for the **YAM
   * [BGP relationship (`bgp`)](Documentation_YAML_Interface#bgp-relationship-bgp)
   * [VRF (`vrf`)](Documentation_YAML_Interface#vrf-vrf)
   * [IP and link addresses (`addresses`)](Documentation_YAML_Interface#ip-and-link-addresses-addresses)
+  * [MTU (`mtu`)](Documentation_YAML_Interface#mtu-mtu)
+  * [Additional custom configuration (`additional_config`)](Documentation_YAML_Interface#additional-custom-configuration-additional_config)
 
 ---
 
