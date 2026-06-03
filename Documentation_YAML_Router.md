@@ -114,6 +114,13 @@ To see how to define interfaces, check out the documentation of [interface confi
 > [!IMPORTANT]
 > Interfaces' names must be unique. router-quack doesn't check their validity with the router.
 
+## Global settings
+
+Some settings are no intrinsic to AS, rather to routers, yet they are defined at the AS level to be applied to all routers by default (hence the 'global'). Naturally, they can be overridden in each router.
+
+These settings are:
+- [MTU](Documentation_YAML_Interface#mtu-mtu)
+
 ---
 
 <p align="center">
