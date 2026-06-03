@@ -25,6 +25,7 @@ This aims to be a comprehensive user documentation of router-quack for the **YAM
   * [Configuring VRFs (`vrfs`)](Documentation_YAML_Router#configuring-vrfs-vrfs)
   * [Additional custom configuration (`additional_config`)](Documentation_YAML_Router#additional-custom-configuration-additional_config)
   * [Defining interfaces (`interfaces`)](Documentation_YAML_Router#defining-interfaces-interfaces)
+  * [Other default settings](Documentation_YAML_Router#global-settings)
 * [Interface configuration](Documentation_YAML_Interface)
   * [Neighbour router (`neighbour`)](Documentation_YAML_Interface#neighbour-router-neighbour)
   * [BGP relationship (`bgp`)](Documentation_YAML_Interface#bgp-relationship-bgp)
